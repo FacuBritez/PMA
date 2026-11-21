@@ -6176,6 +6176,7 @@ GameObject:
   m_Component:
   - component: {fileID: 329979418}
   - component: {fileID: 329979417}
+  - component: {fileID: 329979419}
   m_Layer: 0
   m_Name: FileWatcher
   m_TagString: Untagged
@@ -6216,6 +6217,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &329979419
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 329979416}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 92a860ba9db2db041b97901e2088617b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::QuitarBordeVentana
 --- !u!1 &513505830
 GameObject:
   m_ObjectHideFlags: 0
@@ -13929,6 +13942,7 @@ GameObject:
   - component: {fileID: 1435923439}
   - component: {fileID: 1435923442}
   - component: {fileID: 1435923443}
+  - component: {fileID: 1435923444}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -13971,9 +13985,9 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0.0009846985
+    x: 0
     y: 0
-    width: 0.9980306
+    width: 1
     height: 1
   near clip plane: 0.01
   far clip plane: 911.9
@@ -14067,7 +14081,25 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AspectRatioController
   targetAspect: 5.33
-  constrainCameraViewport: 1
+  constrainCameraViewport: 0
+--- !u!114 &1435923444
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1435923438}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 45099d624c1e6c14e9514f4e5ea1ed9c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Klak.Spout.Runtime::Klak.Spout.SpoutSender
+  _spoutName: peces
+  _keepAlpha: 0
+  _captureMethod: 0
+  _sourceCamera: {fileID: 0}
+  _sourceTexture: {fileID: 0}
+  _resources: {fileID: 11400000, guid: f449ebbe2051c2e4d993eaa773a410de, type: 2}
 --- !u!1 &1455088562
 GameObject:
   m_ObjectHideFlags: 0
