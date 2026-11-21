@@ -30,16 +30,20 @@ public class Movement : MonoBehaviour
     // Guardamos el tamaño absoluto para no perderlo al flipear
     private float scaleAbsX;
     private float scaleAbsY;
+    private Quaternion rotBaseFija;
 
     void Start()
     {
-        leftLimit  = centro.x - limitePantalla;
+        leftLimit = centro.x - limitePantalla;
         rightLimit = centro.x + limitePantalla;
 
         // El loader ya seteó localScale con el signo de la dirección inicial.
         // Guardamos los valores absolutos.
         scaleAbsX = Mathf.Abs(transform.localScale.x);
         scaleAbsY = Mathf.Abs(transform.localScale.y);
+
+        // Guardamos la rotación inicial para balancear sobre ella
+        rotBaseFija = transform.rotation;
 
         movingRight = direccionInicial >= 0;
         ApplyFlip();

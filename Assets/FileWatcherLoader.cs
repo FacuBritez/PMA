@@ -58,12 +58,6 @@ public class FileWatcherLoader : MonoBehaviour
             pendingImagePath = null;
         }
     }
-void LoadImage(string path)
-{
-    byte[] bytes = File.ReadAllBytes(path);
-    Texture2D tex = new Texture2D(2, 2);
-    tex.LoadImage(bytes);
-
     void LoadImage(string path)
     {
         byte[] bytes = File.ReadAllBytes(path);
@@ -99,9 +93,7 @@ void LoadImage(string path)
         move.speed = Random.Range(1f, 4f);
     }
 
-    Movement move = go.AddComponent<Movement>();
-    move.speed = Random.Range(1f, 4f);
-}
+
     void OnDestroy()
     {
         watcher?.Dispose();
