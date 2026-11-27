@@ -36,6 +36,14 @@ public class AspectRatioController : MonoBehaviour
         if (cam == null) cam = GetComponent<Camera>();
         if (cam == null) return;
 
+        // Si la cámara renderiza a un RenderTexture (ej. Spout), el RenderTexture ya tiene
+        // las dimensiones exactas; no aplicamos letterbox/pillarbox basado en Screen.
+        if (cam.targetTexture != null)
+        {
+            cam.rect = new Rect(0, 0, 1, 1);
+            return;
+        }
+
         if (constrainCameraViewport)
         {
             float currentAspect = (float)Screen.width / Screen.height;
